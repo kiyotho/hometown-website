@@ -1,0 +1,301 @@
+@font-face {
+    font-family: "Life Saver";
+    src: url(./fonts/LifeSavers-Regular.ttf) format("truetype");
+    src: url(./fonts/LifeSavers-Bold.ttf) format("truetype")
+}
+
+@font-face {
+    font-family: "Life Saver Bold";
+    src: url(./fonts/LifeSavers-Bold.ttf) format("truetype")
+}
+
+@font-face {
+    font-family: "gomarice";
+    src: url(./fonts/gomarice_whats_love_konnamozi.ttf) format(truetype);
+}
+
+body{
+
+    background: #222222;
+    margin : 0;
+
+}
+
+.hero{
+
+    width: auto;
+    height: 573px;
+    padding: 50px 0px 100px 0px;
+
+    background-image: url(./images/bagowali.jpeg);
+    background-size: contain;
+    text-align: center;
+
+    font-family: "Life Saver Bold";
+    font-weight: bold;
+    color: white;
+
+    text-align: center;
+
+}
+
+.welcome{
+
+    display: flex;
+    flex-direction: column; 
+    align-items: center;
+    justify-content: center;
+
+}
+
+#text-welcome{
+    
+    margin-top: 50px;
+    font-size: 60px;
+    
+    background-color: #201e14;
+    border-radius: 3px;
+
+    margin-bottom: 10px;
+
+    padding: 5px 10px 5px 10px;
+
+}
+
+#text-context{
+
+    margin: 0px;
+    font-size: 30px;
+
+    background-color: #D8DDF4ff;
+    color: rgb(21, 72, 111);
+
+}
+
+#down-arrow{
+
+    display: block;
+
+    font-size: 35px;
+    background: #201e14;
+    padding: 15px 27px;
+    margin-left: auto; 
+    margin-right: auto;
+
+    width: 20px; 
+    
+    border-radius: 50%; 
+
+}
+
+#down-arrow:hover{
+
+    background:  #474643;
+
+}
+
+#text-swipe{
+
+    display: block;
+    
+    background: #201e14;
+    width: 130px;
+
+    border-radius: 10px;
+    opacity: 0.5;
+
+}
+
+.swipe{
+
+    width: 130px;
+    margin:  350px auto 0px auto;
+
+    text-align: center;
+    
+}
+
+.img-block{
+
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+
+}
+
+.block{
+
+    font-size: 20px;
+    text-align: center;
+    width: 350px;
+
+    font-family:'Times New Roman', Times, serif;
+    font-weight: 500;
+    color: white;
+
+    background-color: #474643;
+    padding: 30px;
+    border-radius: 30px;
+
+    margin-top: 70px;
+    margin-bottom: 70px;
+
+}
+
+.Middle-section{
+
+    display: flex;
+
+    justify-content: space-around;
+
+    background: #353434;
+    margin:30px 20px 20px 20px; 
+    border-radius: 10px;
+
+}
+
+#text-city-desc{
+
+    padding-top: 50px;
+    margin-top: 200px;
+    height: 240px;
+}
+
+.second-section{
+
+    margin: 20px; 
+    display: flex;
+    justify-content: space-around;
+
+    background :rgba(11, 44, 68, 0.767);
+    margin-top: 50px;
+
+    padding: 70px 10px 70px 10px;
+    border-radius: 10px;
+
+}
+
+#img-binni{
+
+    width: 500px; 
+
+    border-radius: 20px;
+}
+
+.text-binni{
+
+    background:rgba(4, 58, 99, 0.767);
+    width: 750px;
+
+    margin-left: 20px;
+
+    color: whitesmoke;
+    padding: 30px;
+    
+    font-size: 22px;
+
+    border-radius: 20px;
+    font-family: "lora";
+
+    
+}
+
+#Footer-real{
+
+    font-family: "Life Saver Bold";
+    padding: 30px;
+
+    color: whitesmoke;
+    font-size: 27px;
+
+    background: #31312e;
+
+}
+
+#haunted-house{
+
+    width: 500px; 
+
+    border-radius: 20px;
+}
+
+#id-text-binni{
+
+    margin-right: 2opx;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ---- fix hero background ---- */
+.hero {
+    background-size: cover;          /* was: contain */
+    background-position: center;
+    height: auto;                    /* let it breathe */
+    min-height: 573px;
+}
+
+/* ---- fluid blocks ---- */
+.block {
+    width: clamp(250px, 90%, 350px); /* shrinks gracefully */
+}
+
+/* ---- fluid second-section images ---- */
+#img-binni,
+#haunted-house {
+    width: min(500px, 90%);
+    height: auto;
+}
+
+/* ---- fluid text box ---- */
+.text-binni {
+    width: clamp(280px, 90%, 750px);
+}
+
+/* ---- MOBILE: stack everything vertically ---- */
+@media (max-width: 768px) {
+
+    #text-welcome {
+        font-size: 32px;
+    }
+
+    #text-context {
+        font-size: 18px;
+    }
+
+    .Middle-section {
+        flex-direction: column;
+        align-items: center;
+        margin: 15px 10px;
+    }
+
+    .second-section {
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+    }
+
+    /* swap order so image doesn't get buried under text */
+    #haunted-house {
+        order: -1;
+    }
+
+    .swipe {
+        margin-top: 150px; /* less aggressive on mobile */
+    }
+
+    .block {
+        margin-top: 30px;
+        margin-bottom: 30px;
+    }
+}
